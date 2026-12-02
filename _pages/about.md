@@ -67,7 +67,7 @@ Long-term user modeling, personalized interaction, and affective understanding, 
 
 Experience-driven learning and self-improvement, together with supporting work on continual learning, efficient reasoning, and multilingual capability enhancement.
 
-1. Xingyu Sui, **Weixiang Zhao**<sup>*</sup>, Yongxin Tang, Yanyan Zhao, Yang Wu, Dandan Tu, Bing Qin. *Learning to Learn from Multimodal Experience.* <u>NeurIPS 2026</u>.
+1. Xingyu Sui, **Weixiang Zhao** <sup>*</sup>, Yongxin Tang, Yanyan Zhao, Yang Wu, Dandan Tu, Bing Qin. *Learning to Learn from Multimodal Experience.* <u>NeurIPS 2026</u>.
 2. **Weixiang Zhao**, Yingshuo Wang, Yichen Zhang, Yang Deng, Yanyan Zhao, Wanxiang Che, Bing Qin, Ting Liu. *Large Language Model Agents Are Not Always Faithful Self-Evolvers.* <u>ICML 2026</u>. [[paper]](https://arxiv.org/pdf/2601.22436)
 3. **Weixiang Zhao**˟, Xingyu Sui˟, Jiahe Guo˟, Yulin Hu˟, Yang Deng, Yanyan Zhao, Bing Qin, Wanxiang Che, Tat-Seng Chua, Ting Liu. *Trade-offs in Large Reasoning Models: An Empirical Analysis of Deliberative and Adaptive Reasoning over Foundational Capabilities*. <u>AAAI 2026</u>. [[paper]](https://arxiv.org/pdf/2503.17979) [[repo]](https://github.com/SCIR-SC-Qiaoban-Team/FreeEvalLM)
 4. **Weixiang Zhao**, Jiahe Guo, Yang Deng, Xingyu Sui, Yulin Hu, Yanyan Zhao, Wanxiang Che, Bing Qin, Tat-Seng Chua, Ting Liu. *Exploring and Exploiting the Inherent Efficiency within Large Reasoning Models for Self-Guided Efficiency Enhancement*. <u>arXiv:2506.15647</u>. [[paper]](https://arxiv.org/pdf/2506.15647)
