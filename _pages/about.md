@@ -77,9 +77,9 @@ Experience-driven learning and self-improvement, together with supporting work o
 
 Building safe and trustworthy LLMs and agents through safety alignment and adaptation to human values, cultural norms, and multilingual contexts.
 
-#### Safety Alignment
+<h4 id="safety-alignment" style="font-size: 1.1em; font-weight: 700; line-height: 1.4; margin: 1.6em 0 0.45em; padding-bottom: 0.35em; border-bottom: 1px solid #e5e7eb;">Safety Alignment</h4>
 
-Safety risk evaluation and mitigation, jailbreak defense, and robust safety alignment for LLMs and self-evolving agents.
+<p style="font-size: 0.85em; line-height: 1.5; color: #687078; margin: 0 0 1em;">Safety evaluation, jailbreak defense, and robust alignment.</p>
 
 1. **Weixiang Zhao**, Yichen Zhang, Yingshuo Wang, Yang Deng, Yanyan Zhao, Xuda Zhi, Yongbo Huang, Wanxiang Che, Bing Qin, Ting Liu. *On Safety Risks in Experience-Driven Self-Evolving Agents.* <u>ACL 2026 (Findings)</u>.
 2. **Weixiang Zhao**, Yulin Hu, Zhuojun Li, Yang Deng, Jiahe Guo, Xingyu Sui, Yanyan Zhao, Bing Qin, Ting Liu. *Towards Comprehensive Post Safety Alignment of Large Language Models via Safety Patching.* <u>IJCAI 2026</u>. [[paper]](https://arxiv.org/abs/2405.13820)
@@ -87,9 +87,9 @@ Safety risk evaluation and mitigation, jailbreak defense, and robust safety alig
 4. **Weixiang Zhao**˟, Jiahe Guo˟, Yulin Hu, Yang Deng, An Zhang, Xingyu Sui, Xinyang Han, Yanyan Zhao, Bing Qin, Tat-Seng Chua, Ting Liu. *AdaSteer: Your Aligned LLM is Inherently an Adaptive Jailbreak Defender.* <u>EMNLP 2025 (Main, 🌟Oral)</u>. [[paper]](https://arxiv.org/abs/2504.09466) [[repo]](https://github.com/MuyuenLP/AdaSteer)
 5. **Weixiang Zhao**, Yulin Hu, Xingyu Sui, Zhuojun Li, Yang Deng, Yanyan Zhao, Bing Qin, Wanxiang Che. *The Gains Do not Make Up for the Losses: A Comprehensive Evaluation for Safety Alignment of Large Language Models via Machine Unlearning.* <u>Frontiers of Computer Science, 2025</u>.
 
-#### Value, Cultural, and Multilingual Adaptation
+<h4 id="value-cultural-and-multilingual-adaptation" style="font-size: 1.1em; font-weight: 700; line-height: 1.4; margin: 1.6em 0 0.45em; padding-bottom: 0.35em; border-bottom: 1px solid #e5e7eb;">Value, Cultural, and Multilingual Adaptation</h4>
 
-Human–AI conflict evaluation, cultural alignment, multilingual reasoning and capability enhancement, and multilingual safety adaptation.
+<p style="font-size: 0.85em; line-height: 1.5; color: #687078; margin: 0 0 1em;">Human–AI conflict, cultural alignment, and multilingual capabilities and safety.</p>
 
 1. **Weixiang Zhao**, Yulin Hu, Jiahe Guo, Xingyu Sui, Tongtong Wu, Yang Deng, Yanyan Zhao, Bing Qin, Wanxiang Che, Ting Liu. *Lens: Rethinking Multilingual Enhancement for Large Language Models.* <u>AAAI 2027</u>. [[paper]](https://arxiv.org/pdf/2410.04407) [[repo]](https://github.com/circle-hit/Lens)
 2. **Weixiang Zhao**, Haozhen Li, Yanyan Zhao, Yongbo Huang, Hao He, Bing Qin, Ting Liu. *ConflictBench: Evaluating Human-AI Conflict via Interactive and Visually Grounded Environments.* <u>ACM MM 2026</u>.
