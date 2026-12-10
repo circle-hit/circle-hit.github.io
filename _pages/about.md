@@ -65,28 +65,37 @@ Long-term user modeling, personalized interaction, and affective understanding, 
 
 ### Experience-Driven Self-Evolving Agents
 
-Experience-driven learning and self-improvement, together with supporting work on continual learning, efficient reasoning, and multilingual capability enhancement.
+Experience-driven learning and self-improvement, together with supporting work on continual learning and efficient reasoning.
 
 1. Xingyu Sui, **Weixiang Zhao**<sup>&#42;</sup>, Yongxin Tang, Yanyan Zhao, Yang Wu, Dandan Tu, Bing Qin. *Learning to Learn from Multimodal Experience.* <u>NeurIPS 2026</u>.
 2. **Weixiang Zhao**, Yingshuo Wang, Yichen Zhang, Yang Deng, Yanyan Zhao, Wanxiang Che, Bing Qin, Ting Liu. *Large Language Model Agents Are Not Always Faithful Self-Evolvers.* <u>ICML 2026</u>. [[paper]](https://arxiv.org/pdf/2601.22436)
 3. **Weixiang Zhao**˟, Xingyu Sui˟, Jiahe Guo˟, Yulin Hu˟, Yang Deng, Yanyan Zhao, Bing Qin, Wanxiang Che, Tat-Seng Chua, Ting Liu. *Trade-offs in Large Reasoning Models: An Empirical Analysis of Deliberative and Adaptive Reasoning over Foundational Capabilities*. <u>AAAI 2026</u>. [[paper]](https://arxiv.org/pdf/2503.17979) [[repo]](https://github.com/SCIR-SC-Qiaoban-Team/FreeEvalLM)
 4. **Weixiang Zhao**, Jiahe Guo, Yang Deng, Xingyu Sui, Yulin Hu, Yanyan Zhao, Wanxiang Che, Bing Qin, Tat-Seng Chua, Ting Liu. *Exploring and Exploiting the Inherent Efficiency within Large Reasoning Models for Self-Guided Efficiency Enhancement*. <u>arXiv:2506.15647</u>. [[paper]](https://arxiv.org/pdf/2506.15647)
-5. **Weixiang Zhao**, Jiahe Guo, Yang Deng, Tongtong Wu, Wenxuan Zhang, Yulin Hu, Xingyu Sui, Yanyan Zhao, Wanxiang Che, Bing Qin, Tat-Seng Chua, Ting Liu. *When Less Language is More: Language-Reasoning Disentanglement Makes LLMs Better Multilingual Reasoners.* <u>NeurIPS 2025 (🌟Spotlight - Top 3.2% of Submissions)</u>. [[paper]](https://arxiv.org/pdf/2505.15257)
-6. **Weixiang Zhao**, Yulin Hu, Jiahe Guo, Xingyu Sui, Tongtong Wu, Yang Deng, Yanyan Zhao, Bing Qin, Wanxiang Che, Ting Liu. *Lens: Rethinking Multilingual Enhancement for Large Language Models.* <u>AAAI 2027</u>. [[paper]](https://arxiv.org/pdf/2410.04407) [[repo]](https://github.com/circle-hit/Lens)
-7. **Weixiang Zhao**, Shilong Wang, Yulin Hu, Yanyan Zhao, Bing Qin, Xuanyu Zhang, Qing Yang, Dongliang Xu, Wanxiang Che. *SAPT: A Shared Attention Framework for Parameter-Efficient Continual Learning of Large Language Models.* <u>ACL 2024 (Main)</u>. [[paper]](https://arxiv.org/abs/2401.08295) [[repo]](https://github.com/circle-hit/SAPT)
+5. **Weixiang Zhao**, Shilong Wang, Yulin Hu, Yanyan Zhao, Bing Qin, Xuanyu Zhang, Qing Yang, Dongliang Xu, Wanxiang Che. *SAPT: A Shared Attention Framework for Parameter-Efficient Continual Learning of Large Language Models.* <u>ACL 2024 (Main)</u>. [[paper]](https://arxiv.org/abs/2401.08295) [[repo]](https://github.com/circle-hit/SAPT)
 
 ### Trustworthy AI Agents
 
-Safety, robustness, and controllability of LLMs and agents, including risks arising from personalization and self-evolution.
+Building safe and trustworthy LLMs and agents through safety alignment and adaptation to human values, cultural norms, and multilingual contexts.
 
-1. **Weixiang Zhao**, Haozhen Li, Yanyan Zhao, Yongbo Huang, Hao He, Bing Qin, Ting Liu. *ConflictBench: Evaluating Human-AI Conflict via Interactive and Visually Grounded Environments.* <u>ACM MM 2026</u>.
-2. **Weixiang Zhao**, Yichen Zhang, Yingshuo Wang, Yang Deng, Yanyan Zhao, Xuda Zhi, Yongbo Huang, Wanxiang Che, Bing Qin, Ting Liu. *On Safety Risks in Experience-Driven Self-Evolving Agents.* <u>ACL 2026 (Findings)</u>.
+#### Safety Alignment
+
+Safety risk evaluation and mitigation, jailbreak defense, and robust safety alignment for LLMs and self-evolving agents.
+
+1. **Weixiang Zhao**, Yichen Zhang, Yingshuo Wang, Yang Deng, Yanyan Zhao, Xuda Zhi, Yongbo Huang, Wanxiang Che, Bing Qin, Ting Liu. *On Safety Risks in Experience-Driven Self-Evolving Agents.* <u>ACL 2026 (Findings)</u>.
+2. **Weixiang Zhao**, Yulin Hu, Zhuojun Li, Yang Deng, Jiahe Guo, Xingyu Sui, Yanyan Zhao, Bing Qin, Ting Liu. *Towards Comprehensive Post Safety Alignment of Large Language Models via Safety Patching.* <u>IJCAI 2026</u>. [[paper]](https://arxiv.org/abs/2405.13820)
+3. **Weixiang Zhao**˟, Yulin Hu˟, Yang Deng, Jiahe Guo, Xingyu Sui, Xinyang Han, An Zhang, Yanyan Zhao, Bing Qin, Tat-Seng Chua, Ting Liu. *Beware of Your Po! Measuring and Mitigating AI Safety Risks in Role-Play Fine-Tuning of LLMs.* <u>ACL 2025 (Main)</u>. [[paper]](https://arxiv.org/pdf/2502.20968) [[repo]](https://github.com/yulinlp/SaRFT)
+4. **Weixiang Zhao**˟, Jiahe Guo˟, Yulin Hu, Yang Deng, An Zhang, Xingyu Sui, Xinyang Han, Yanyan Zhao, Bing Qin, Tat-Seng Chua, Ting Liu. *AdaSteer: Your Aligned LLM is Inherently an Adaptive Jailbreak Defender.* <u>EMNLP 2025 (Main, 🌟Oral)</u>. [[paper]](https://arxiv.org/abs/2504.09466) [[repo]](https://github.com/MuyuenLP/AdaSteer)
+5. **Weixiang Zhao**, Yulin Hu, Xingyu Sui, Zhuojun Li, Yang Deng, Yanyan Zhao, Bing Qin, Wanxiang Che. *The Gains Do not Make Up for the Losses: A Comprehensive Evaluation for Safety Alignment of Large Language Models via Machine Unlearning.* <u>Frontiers of Computer Science, 2025</u>.
+
+#### Value, Cultural, and Multilingual Adaptation
+
+Human–AI conflict evaluation, cultural alignment, multilingual reasoning and capability enhancement, and multilingual safety adaptation.
+
+1. **Weixiang Zhao**, Yulin Hu, Jiahe Guo, Xingyu Sui, Tongtong Wu, Yang Deng, Yanyan Zhao, Bing Qin, Wanxiang Che, Ting Liu. *Lens: Rethinking Multilingual Enhancement for Large Language Models.* <u>AAAI 2027</u>. [[paper]](https://arxiv.org/pdf/2410.04407) [[repo]](https://github.com/circle-hit/Lens)
+2. **Weixiang Zhao**, Haozhen Li, Yanyan Zhao, Yongbo Huang, Hao He, Bing Qin, Ting Liu. *ConflictBench: Evaluating Human-AI Conflict via Interactive and Visually Grounded Environments.* <u>ACM MM 2026</u>.
 3. **Weixiang Zhao**˟, Haozhen Li˟, Yanyan Zhao, Haixiao Liu, Biye Li, Ting Liu, Bing Qin. *CultureRL: Internalizing Cultural Principles in Large Language Models via Norm-Driven Reinforcement Learning.* <u>AAAI 2026</u>.
-4. **Weixiang Zhao**, Yulin Hu, Zhuojun Li, Yang Deng, Jiahe Guo, Xingyu Sui, Yanyan Zhao, Bing Qin, Ting Liu. *Towards Comprehensive Post Safety Alignment of Large Language Models via Safety Patching.* <u>IJCAI 2026</u>. [[paper]](https://arxiv.org/abs/2405.13820)
-5. **Weixiang Zhao**, Yulin Hu, Yang Deng, Jiahe Guo, An Zhang, Yanyan Zhao, Bing Qin, Tat-Seng Chua, Ting Liu. *MPO: Multilingual Safety Alignment via Reward Gap Optimization.* <u>ACL 2025 (Main, 🌟Oral & Panel - Top 0.3% of Submissions)</u>. [[paper]](https://arxiv.org/pdf/2505.16869) [[repo]](https://github.com/circle-hit/MPO)
-6. **Weixiang Zhao**˟, Yulin Hu˟, Yang Deng, Jiahe Guo, Xingyu Sui, Xinyang Han, An Zhang, Yanyan Zhao, Bing Qin, Tat-Seng Chua, Ting Liu. *Beware of Your Po! Measuring and Mitigating AI Safety Risks in Role-Play Fine-Tuning of LLMs.* <u>ACL 2025 (Main)</u>. [[paper]](https://arxiv.org/pdf/2502.20968) [[repo]](https://github.com/yulinlp/SaRFT)
-7. **Weixiang Zhao**˟, Jiahe Guo˟, Yulin Hu, Yang Deng, An Zhang, Xingyu Sui, Xinyang Han, Yanyan Zhao, Bing Qin, Tat-Seng Chua, Ting Liu. *AdaSteer: Your Aligned LLM is Inherently an Adaptive Jailbreak Defender.* <u>EMNLP 2025 (Main, 🌟Oral)</u>. [[paper]](https://arxiv.org/abs/2504.09466) [[repo]](https://github.com/MuyuenLP/AdaSteer)
-8. **Weixiang Zhao**, Yulin Hu, Xingyu Sui, Zhuojun Li, Yang Deng, Yanyan Zhao, Bing Qin, Wanxiang Che. *The Gains Do not Make Up for the Losses: A Comprehensive Evaluation for Safety Alignment of Large Language Models via Machine Unlearning.* <u>Frontiers of Computer Science, 2025</u>.
+4. **Weixiang Zhao**, Yulin Hu, Yang Deng, Jiahe Guo, An Zhang, Yanyan Zhao, Bing Qin, Tat-Seng Chua, Ting Liu. *MPO: Multilingual Safety Alignment via Reward Gap Optimization.* <u>ACL 2025 (Main, 🌟Oral & Panel - Top 0.3% of Submissions)</u>. [[paper]](https://arxiv.org/pdf/2505.16869) [[repo]](https://github.com/circle-hit/MPO)
+5. **Weixiang Zhao**, Jiahe Guo, Yang Deng, Tongtong Wu, Wenxuan Zhang, Yulin Hu, Xingyu Sui, Yanyan Zhao, Wanxiang Che, Bing Qin, Tat-Seng Chua, Ting Liu. *When Less Language is More: Language-Reasoning Disentanglement Makes LLMs Better Multilingual Reasoners.* <u>NeurIPS 2025 (🌟Spotlight - Top 3.2% of Submissions)</u>. [[paper]](https://arxiv.org/pdf/2505.15257)
 
 <!-- ## Talks
 
